@@ -1,12 +1,8 @@
 
----
 
-# 📘 2. PLANTILLA WIKI DEL PROYECTO (Markdown)
 
-> Cada sección puede ser una página independiente en la Wiki o un solo documento.
-
-```markdown
 # Wiki del Proyecto
+ Cada sección puede ser una página independiente en la Wiki.
 
 ## Índice de Contenidos
 1. Visión General del Proyecto
