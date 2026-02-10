@@ -2,7 +2,7 @@
 
 
 # Wiki del Proyecto
- Cada sección puede ser una página independiente en la Wiki.
+ Cada sección debe ser una página independiente en la Wiki.
 
 ## Índice de Contenidos
 1. Visión General del Proyecto
